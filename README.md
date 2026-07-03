@@ -17,7 +17,7 @@
 
 🎯 Passion-driven **Software Engineer** specializing in **Laravel & PHP-based web applications**.  
 🧩 I thrive at the intersection of **technology, design, and innovation.**  
-🧠 Currently exploring **AI, Cloud Deployment, and Advanced Laravel Architectures.**  
+🧠 Currently exploring **Advanced Laravel Architectures.**  
 📬 Reach me anytime → **`mshahinalam01@gmail.com`**  
 🌐 Explore more → [shahinalam-dev.github.io](https://shahinalam-dev.github.io) 
 
@@ -32,7 +32,6 @@
   <img src="https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
   <img src="https://img.shields.io/badge/-API_Integration-00C4FF?style=for-the-badge&logo=swagger&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/-Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
   <img src="https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
@@ -54,7 +53,6 @@
 ## 🎯 Key Focus Areas  
 
 <p align="center">
-  <img src="https://img.shields.io/badge/-Software%20Architecture-0077FF?style=for-the-badge&logo=archlinux&logoColor=white" />
   <img src="https://img.shields.io/badge/-API%20Development-00C4FF?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/-Database%20Design-1E90FF?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/-Performance%20Optimization-0077FF?style=for-the-badge&logo=rocket&logoColor=white" />
@@ -83,5 +81,5 @@
 
 ---
 
-## 🔎
-Laravel Developer, PHP Developer, Software Engineer, MySQL, JavaScript, API Development, Full Stack Developer, Bangladesh
+<!-- SEO Optimization Tags Hidden for Visitors -->
+<!-- Laravel Developer, PHP Developer, Software Engineer, MySQL, JavaScript, API Development, Full Stack Developer, Bangladesh -->
