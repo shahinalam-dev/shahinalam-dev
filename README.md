@@ -69,6 +69,7 @@
   <a href="https://www.linkedin.com/in/shahinalam-dev/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/shahinalam-dev"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://shahinalam-dev.github.io/"><img src="https://img.shields.io/badge/-Portfolio-00C4FF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://dev.to/shahinalam-dev"><img src="https://img.shields.io/badge/-DEV.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV Community" /></a>
 </p>
 
 ---
