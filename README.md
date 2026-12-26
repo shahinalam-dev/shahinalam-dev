@@ -5,7 +5,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF5F6D,50:FFC371,100:00C4FF&height=150&section=header&animation=fadeIn" />
 
 # 👋 Hey, I'm Md. Shahin Alam (shahinalam-dev) 
-### 💻 Software Engineer | 🌐 Laravel & PHP Developer | 📍 Dhaka, Bangladesh  
+### 💻 Software Engineer | 🌐 Full-Stack Developer | 📍 Dhaka, Bangladesh  
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF5F6D,00C4FF,FFC371&center=true&vCenter=true&width=800&lines=Building+Scalable+Systems+🚀;Crafting+Modern+Web+Architectures+🧠;Delivering+Clean,+Efficient+Code+💡;PHP+|+Laravel+|+JavaScript+|+MySQL+|+API+Integration" />
 
